@@ -34,3 +34,6 @@
 [submodule "26f/ENAE694/hw/hw05"]
 	path = 26f/ENAE694/hw/hw05
 	url = git@github.com:vaisriv/enae694-hw05.git
+[submodule "26f/ENAE601/hw/hw06"]
+	path = 26f/ENAE601/hw/hw06
+	url = git@github.com:vaisriv/enae601-hw06.git
